@@ -24,7 +24,7 @@
 
     <div class="pricing-header px-3 py-3 pt-md-5 pb-md-4 mx-auto text-center">
       <h1 class="display-5">CD</h1>
-      <p class="lead">SQL Injpentest<a href="./wordpress" target="_blank"><b>Wordpress 게시판 </b></a> </p>
+      <p class="lead">SQL Injpentest<a href="./wordpress" target="_blank"><b>W판 </b></a> </p>
     </div>
 
     <div class="container">
